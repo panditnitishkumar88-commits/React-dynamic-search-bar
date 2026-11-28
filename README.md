@@ -1,16 +1,40 @@
-# React + Vite
+# React Dynamic Search Bar 🔍
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## About The Project
+This is a Dynamic Search Bar project built using React.js. It allows users to search and filter data dynamically based on their input.
 
-Currently, two official plugins are available:
+## Live Demo
+[Click Here to View Live Demo](https://panditnitishkumar88-commits.github.io/React-dynamic-search-bar/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- Dynamic Search Functionality
+- Real-Time Filtering
+- React Hooks
+- User-Friendly Interface
 
-## React Compiler
+## Technologies Used
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Installation & Setup
 
-## Expanding the ESLint configuration
+### Clone the Repository
+git clone https://github.com/panditnitishkumar88-commits/React-dynamic-search-bar.git
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Install Dependencies
+npm install
+
+### Start Development Server
+npm run dev
+
+## Learning Outcomes
+- React Components
+- React Hooks
+- Handling User Input
+- Dynamic Search Functionality
+
+## Author
+Nitish Kumar
